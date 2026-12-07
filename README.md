@@ -35,4 +35,4 @@ Simulates how one infrastructure failure cascades through a city's power, water,
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-<sub>`curl https://portfolio.abbykayo.com` prints my résumé in your terminal.</sub>
+<sub>`curl https://portfolio.abeermiglani.com` prints my résumé in your terminal.</sub>
